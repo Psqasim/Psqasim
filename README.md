@@ -57,17 +57,17 @@ motto: "Ship it. Test it. Ship it again."
 ## 🏆 Hackathon Track Record
 
 <table>
-  <tr>
-    <td align="center" width="140"><b>🏅 Alibaba Cloud AI Hackathon Pakistan 2026</b><br/><sub>National Finalist</sub></td>
+    <tr>
+    <td align="center" width="140"><b>🏅 Alibaba Cloud AI Hackathon 2026</b><br/><sub>National Finalist</sub></td>
     <td>
-      <b>Xyron</b> — Voice-first AI assistant for Windows PC<br/>
+      <b>Xyron</b> — Voice-first AI assistant for Windows PC · <a href="https://www.instagram.com/xyron_ai">Instagram @xyron_ai</a><br/>
       Cognitive State Engine · ChromaDB memory · GoalTracker · 4 specialized agents · Ollama offline fallback
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>🥇 Hackathon 0</b><br/><sub>Platinum Tier</sub></td>
     <td>
-      <b>Personal AI Employee</b><br/>
+      <b><a href="https://www.youtube.com/watch?si=QzAl7o0GIe4mWN2b&v=vm0i13t1Z_4&feature=youtu.be">Personal AI Employee</a></b><br/>
       <code>122 commits</code> · <code>97% test coverage</code> · <code>7 agent skills</code> · <code>5 MCP servers</code><br/>
       A2A orchestration · Odoo Cloud integration via XML-RPC · Deployed on Oracle Cloud VM
     </td>
@@ -97,7 +97,6 @@ motto: "Ship it. Test it. Ship it again."
 </table>
 
 **🤝 Collaborations:**
-- **[Xyron](https://github.com/Psqasim)** — Voice-first AI assistant for Windows PC · 18+ PRs across 12 phases · Cognitive State Engine, ChromaDB memory, GoalTracker, 4 specialized agents, Ollama offline fallback
 - **Factory-de-Odoo** — GSD orchestration framework · 33,200+ lines · 28 AI agents · 60 Jinja2 templates · Full Odoo ERP generation
 
 <br/>
