@@ -1,14 +1,14 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- 🎨 ANIMATED WAVE HEADER                                        -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:38BDF8&height=220&section=header&text=Muhammad%20Qasim&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Agentic%20AI%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=18&descColor=A9B1D6&descAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:38BDF8&height=220&section=header&text=Muhammad%20Qasim&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Agentic%20AI%20Engineer%20%7C%20I%20BUILD%20and%20SHIP&descSize=18&descColor=A9B1D6&descAlignY=55" width="100%" />
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- ⌨️ TYPING ANIMATION                                            -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=620&height=70&lines=Building+AI+Agents+That+Actually+Work+%F0%9F%A4%96;6+Shipped+Systems+%C2%B7+97%25+Test+Coverage+%C2%B7+Platinum+Tier+%F0%9F%8F%86" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+AI+Agents+That+Actually+Work+%F0%9F%A4%96;7+Shipped+Systems+%C2%B7+97%25+Test+Coverage+%C2%B7+Platinum+Tier+%F0%9F%8F%86;National+Finalist+%C2%B7+Alibaba+Cloud+AI+Hackathon+Pakistan+2026" alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,13 +36,15 @@
 ```yaml
 name: Muhammad Qasim
 location: Karachi, Pakistan 🇵🇰
-role: Agentic AI Engineer · Full Stack Developer
-learning: GIAIC — Agentic AI Engineering Track
+role: Agentic AI Engineer
+program: GIAIC — Agentic AI Engineering Track
+certified: PCAO-F (816/1000)
+finalist: Alibaba Cloud AI Hackathon Pakistan 2026
 focus:
   - Multi-Agent Orchestration & MCP Servers
   - Production AI Systems with Real Test Suites
   - Cloud-Native Deployments (Free Tier Specialist 😄)
-methodology: "Spec-Kit Plus → spec → plan → tasks → ship"
+methodology: "Spec-Driven Development → spec → plan → tasks → ship"
 motto: "Ship it. Test it. Ship it again."
 ```
 
@@ -56,9 +58,16 @@ motto: "Ship it. Test it. Ship it again."
 
 <table>
   <tr>
+    <td align="center" width="140"><b>🏅 Alibaba Cloud AI Hackathon Pakistan 2026</b><br/><sub>National Finalist</sub></td>
+    <td>
+      <b>Xyron</b> — Voice-first AI assistant for Windows PC<br/>
+      Cognitive State Engine · ChromaDB memory · GoalTracker · 4 specialized agents · Ollama offline fallback
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="140"><b>🥇 Hackathon 0</b><br/><sub>Platinum Tier</sub></td>
     <td>
-      <b><a href="http://129.151.151.212:3000/dashboard">Personal AI Employee</a></b><br/>
+      <b>Personal AI Employee</b><br/>
       <code>122 commits</code> · <code>97% test coverage</code> · <code>7 agent skills</code> · <code>5 MCP servers</code><br/>
       A2A orchestration · Odoo Cloud integration via XML-RPC · Deployed on Oracle Cloud VM
     </td>
@@ -145,20 +154,7 @@ motto: "Ship it. Test it. Ship it again."
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Psqasim&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&v=2" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=Psqasim&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Psqasim&theme=tokyonight&hide_border=true&layout=compact&count_private=true&bg_color=0D1117&v=2" alt="Top Languages" />
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- 📈 ACTIVITY GRAPH                                              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<p align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=Psqasim&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=A9B1D6&v=2" alt="Activity Graph" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=Psqasim&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -181,4 +177,4 @@ motto: "Ship it. Test it. Ship it again."
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=4000&pause=2000&color=7C3AED&center=true&vCenter=true&repeat=true&width=500&height=30&lines=Surpassing+your+limits+is+the+only+option.+%E2%80%94+Asta;Not+giving+up+is+my+magic.+%E2%80%94+Asta;Ship+it.+Test+it.+Ship+it+again.+%F0%9F%9A%80" alt="Quote" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:7C3AED&height=150&section=footer&reversal=true&text=Thanks%20for%20visiting!&fontSize=20&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:7C3AED&height=150&section=footer&reversal=true&text=Thanks%20for%20visiting!&fontSize=20&fontColor=FFFFFF&animation=fadeIn&fontAlignY=65" width="100%" />
