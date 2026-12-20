@@ -8,7 +8,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+AI+Agents+That+Actually+Work+%F0%9F%A4%96;7+Shipped+Systems+%C2%B7+97%25+Test+Coverage+%C2%B7+Platinum+Tier+%F0%9F%8F%86;National+Finalist+%C2%B7+Alibaba+Cloud+AI+Hackathon+Pakistan+2026" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+AI+Agents+That+Actually+Work+%F0%9F%A4%96;8+Shipped+Systems+%C2%B7+97%25+Test+Coverage+%C2%B7+Platinum+Tier+%F0%9F%8F%86;National+Finalist+%C2%B7+Alibaba+Cloud+AI+Hackathon+Pakistan+2026" alt="Typing SVG" />
   </a>
 </p>
 
@@ -65,6 +65,13 @@ motto: "Ship it. Test it. Ship it again."
     </td>
   </tr>
   <tr>
+      <tr>
+    <td align="center" width="140"><b>🏆 FDE Hackathon</b><br/><sub>Rank 6 · 965/1000</sub></td>
+    <td>
+      <b><a href="https://github.com/Psqasim/learn-mcp">Stockroom Inventory</a></b> — Multi-company inventory and purchasing MCP app for Claude and ChatGPT<br/>
+      <code>275 automated tests</code> · <code>9 CI architecture rules</code> · Cloudflare Workers + Neon Postgres row-level security
+    </td>
+  </tr>
     <td align="center" width="140"><b>🥇 Hackathon 0</b><br/><sub>Platinum Tier</sub></td>
     <td>
       <b><a href="https://www.youtube.com/watch?si=QzAl7o0GIe4mWN2b&v=vm0i13t1Z_4&feature=youtu.be">Personal AI Employee</a></b><br/>
@@ -173,7 +180,7 @@ motto: "Ship it. Test it. Ship it again."
 <br/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=4000&pause=2000&color=7C3AED&center=true&vCenter=true&repeat=true&width=500&height=30&lines=Surpassing+your+limits+is+the+only+option.+%E2%80%94+Asta;Not+giving+up+is+my+magic.+%E2%80%94+Asta;Ship+it.+Test+it.+Ship+it+again.+%F0%9F%9A%80" alt="Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=4000&pause=2000&color=7C3AED&center=true&vCenter=true&repeat=true&width=500&height=30&lines=Surpassing+your+limits+is+the+only+option.+%E2%80%94+Yami;Not+giving+up+is+my+magic.+%E2%80%94+Asta;Ship+it.+Test+it.+Ship+it+again.+%F0%9F%9A%80" alt="Quote" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:7C3AED&height=150&section=footer&reversal=true&text=Thanks%20for%20visiting!&fontSize=20&fontColor=FFFFFF&animation=fadeIn&fontAlignY=65" width="100%" />
