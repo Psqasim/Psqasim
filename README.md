@@ -54,10 +54,11 @@ motto: "Ship it. Test it. Ship it again."
 <!-- 🏆 HACKATHON TRACK RECORD                                      -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+
 ## 🏆 Hackathon Track Record
 
 <table>
-    <tr>
+  <tr>
     <td align="center" width="140"><b>🏅 Alibaba Cloud AI Hackathon 2026</b><br/><sub>National Finalist</sub></td>
     <td>
       <b>Xyron</b> — Voice-first AI assistant for Windows PC · <a href="https://www.instagram.com/xyron_ai">Instagram @xyron_ai</a><br/>
@@ -65,13 +66,14 @@ motto: "Ship it. Test it. Ship it again."
     </td>
   </tr>
   <tr>
-      <tr>
-    <td align="center" width="140"><b>🏆 FDE Hackathon</b><br/><sub>Rank 6 · 965/1000</sub></td>
+    <td align="center" width="140"><b>🎯 Build and Sell MCP Apps</b><br/><sub>965/1000</sub></td>
     <td>
       <b><a href="https://github.com/Psqasim/learn-mcp">Stockroom Inventory</a></b> — Multi-company inventory and purchasing MCP app for Claude and ChatGPT<br/>
-      <code>275 automated tests</code> · <code>9 CI architecture rules</code> · Cloudflare Workers + Neon Postgres row-level security
+      <code>275 tests</code> · <code>9 architecture rules in CI</code> · Cloudflare Workers · Neon Postgres (RLS) · Better Auth · Stripe (test mode)<br/>
+      Live MCP endpoint: <code>https://learn-mcp-step-21.psqasim2.workers.dev/mcp</code>
     </td>
   </tr>
+  <tr>
     <td align="center" width="140"><b>🥇 Hackathon 0</b><br/><sub>Platinum Tier</sub></td>
     <td>
       <b><a href="https://www.youtube.com/watch?si=QzAl7o0GIe4mWN2b&v=vm0i13t1Z_4&feature=youtu.be">Personal AI Employee</a></b><br/>
@@ -102,6 +104,8 @@ motto: "Ship it. Test it. Ship it again."
     </td>
   </tr>
 </table>
+
+🎯 Scored **965/1000** in Panaversity's *Build and Sell MCP Apps* (CCDV-F Bootcamp Part I), graded by The AI Examination Board. [Public ranking](https://github.com/panaversity/learn-mcp/blob/main/RANKING.md) · [Submitted work](https://github.com/Psqasim/learn-mcp)
 
 **🤝 Collaborations:**
 - **Factory-de-Odoo** — GSD orchestration framework · 33,200+ lines · 28 AI agents · 60 Jinja2 templates · Full Odoo ERP generation
