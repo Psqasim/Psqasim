@@ -8,7 +8,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+AI+Agents+That+Actually+Work+%F0%9F%A4%96;8+Shipped+Systems+%C2%B7+97%25+Test+Coverage+%C2%B7+Platinum+Tier+%F0%9F%8F%86;National+Finalist+%C2%B7+Alibaba+Cloud+AI+Hackathon+Pakistan+2026" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+AI+Agents+That+Actually+Work+%F0%9F%A4%96;8+AI+Projects+%C2%B7+6+Shipped+%C2%B7+97%25+Test+Coverage+%C2%B7+Platinum+Tier+%F0%9F%8F%86;National+Finalist+%C2%B7+Alibaba+Cloud+AI+Hackathon+Pakistan+2026" alt="Typing SVG" />
   </a>
 </p>
 
@@ -37,7 +37,8 @@
 name: Muhammad Qasim
 location: Karachi, Pakistan 🇵🇰
 role: Agentic AI Engineer
-program: GIAIC — Agentic AI Engineering Track
+program: "GIAIC, 2024 – Present · Certified AI, Metaverse & Web 3.0 Developer & Solopreneur (WMD)"
+projects: 8 AI projects · 6 shipped
 certified: PCAO-F (816/1000)
 finalist: Alibaba Cloud AI Hackathon Pakistan 2026
 focus:
@@ -61,7 +62,7 @@ motto: "Ship it. Test it. Ship it again."
   <tr>
     <td align="center" width="140"><b>🏅 Alibaba Cloud AI Hackathon 2026</b><br/><sub>National Finalist</sub></td>
     <td>
-      <b>Xyron</b> — Voice-first AI assistant for Windows PC · <a href="https://www.instagram.com/xyron_ai">Instagram @xyron_ai</a><br/>
+      <b>Xyron</b> — Urdu-speaking AI PC operator, co-built with Tayyab Aziz · top 300 from 16,000 registrations · <a href="https://www.instagram.com/xyron_ai">Instagram @xyron_ai</a><br/>
       Cognitive State Engine · ChromaDB memory · GoalTracker · 4 specialized agents · Ollama offline fallback
     </td>
   </tr>
@@ -98,7 +99,7 @@ motto: "Ship it. Test it. Ship it again."
   <tr>
     <td align="center" width="140"><b>🔥 Hackathon 5</b><br/><sub>Submitted</sub></td>
     <td>
-      <b><a href="https://crm-digital-fte-two.vercel.app/">Digital FTE Factory</a></b> — 24/7 AI Customer Success Agent<br/>
+      <b><a href="https://crm-digital-fte-two.vercel.app/">CRM Digital FTE</a></b> — 24/7 AI Customer Success Agent<br/>
       NexaFlow B2B SaaS · Gmail + WhatsApp + Web Form tickets<br/>
       <code>7 FastMCP tools</code> · <code>5-skill SkillsInvoker</code> · <code>101 tests</code>
     </td>
@@ -107,8 +108,10 @@ motto: "Ship it. Test it. Ship it again."
 
 🎯 Scored **965/1000** in Panaversity's *Build and Sell MCP Apps* (CCDV-F Bootcamp Part I), graded by The AI Examination Board. [Public ranking](https://github.com/panaversity/learn-mcp/blob/main/RANKING.md) · [Submitted work](https://github.com/Psqasim/learn-mcp)
 
+🌐 Portfolio: [psqasim-dev.vercel.app](https://psqasim-dev.vercel.app) — 3D hero, several languages, and an AI chatbot that replies in the visitor's language.
+
 **🤝 Collaborations:**
-- **Factory-de-Odoo** — GSD orchestration framework · 33,200+ lines · 28 AI agents · 60 Jinja2 templates · Full Odoo ERP generation
+- **Factory-de-Odoo** (Architecture Reviewer & MCP Advisor) — GSD orchestration framework · 33,200+ lines · 28 AI agents · 60 Jinja2 templates · Full Odoo ERP generation
 
 <br/>
 
